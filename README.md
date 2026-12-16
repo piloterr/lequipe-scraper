@@ -15,8 +15,8 @@ Use it for media monitoring, news aggregation, sentiment analysis, market intell
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [L'Équipe Article API](#léquipe-article-api) | `/v2/lequipe/article` | 2 | Read one L'Équipe story |
-| [L'Équipe Search API](#léquipe-search-api) | `/v2/lequipe/search` | 2 | List L'Équipe stories from the front page, a section URL, or a keyword. |
+| [L'Équipe Article API](#léquipe-article-api) | `/v2/lequipe/article` | 200 | Read one L'Équipe story |
+| [L'Équipe Search API](#léquipe-search-api) | `/v2/lequipe/search` | 200 | List L'Équipe stories from the front page, a section URL, or a keyword. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one L'Équipe story: headline, byline, timestamps, and paragraphs.
 
-`GET | POST https://api.piloterr.com/v2/lequipe/article` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/lequipe/article` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -146,7 +146,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 List L'Équipe stories from the front page, a section URL, or a keyword.
 
-`GET | POST https://api.piloterr.com/v2/lequipe/search` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/lequipe/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -300,7 +300,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/lequipe/article` **2**, `/v2/lequipe/search` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/lequipe/article` **200**, `/v2/lequipe/search` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the L'Équipe API return?
 
