@@ -2,7 +2,7 @@
 // Usage: PILOTERR_API_KEY=your-key node search.mjs
 
 const params = new URLSearchParams({
-  "query": "https://www.lequipe.fr",
+  "query": "https://www.lequipe.fr/Football",
 });
 
 const response = await fetch(`https://api.piloterr.com/v2/lequipe/search?${params}`, {
